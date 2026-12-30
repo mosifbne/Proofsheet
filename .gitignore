@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.space-build/
+.harness/
+audits/
+app.db
+app.db-*
+blobs/
+*.tsbuildinfo
+.env
+.env.*

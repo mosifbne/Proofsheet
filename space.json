@@ -1,0 +1,8 @@
+{
+  "description": "Proofsheet is a human-in-the-loop AI image QA studio demo on a fictional Brisbane riverbank field guide. It shows versioned briefs, seeded candidate batches, deterministic QA flags, a review queue, variant comparison, provenance and approved-only export.",
+  "entry": "client/dist/index.html",
+  "name": "Proofsheet",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "proofsheet"
+}
