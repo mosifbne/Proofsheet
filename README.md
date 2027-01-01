@@ -16,6 +16,24 @@ demo data. No client material is used or referenced beyond the general
 capability this demonstrates: designing AI image production workflows with
 human review, quality gates and traceability.
 
+![Review queue: seeded Field Notes candidates with QA flags and progress header](docs/screenshots/review-queue.svg)
+
+*Review queue — 41 seeded candidates across 10 briefs, deterministic QA flags
+explaining themselves, and a progress header. The dataset is fictional and
+labelled as such in-app.*
+
+![Variant comparison: three Glasswing River Moth variants side by side](docs/screenshots/compare-variants.svg)
+
+*Variant comparison — 2–4 variants side by side with synchronised zoom;
+picking a winner is a human decision and archives the rest with the reason
+recorded.*
+
+![Approved-only export with provenance manifest](docs/screenshots/export-approved.svg)
+
+*Approved-only export — the ZIP carries the approved plates plus
+`manifest.json` (full provenance) and `summary.csv`. Unapproved assets are
+never included.*
+
 ## What you can do in the demo
 
 - **Review queue** — 41 seeded candidates across 10 briefs, with status /
